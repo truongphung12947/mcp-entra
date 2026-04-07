@@ -41,7 +41,6 @@ def get_user_profile(user_id_or_upn: str) -> dict:
 def get_user_signin_info(user_id: str, limit: int = 25) -> list[dict]:
     """
     Get recent sign-in log events for a given user (by userId).
-    Requires Graph audit log permissions (e.g., AuditLog.Read.All).
     """
     return client.get_user_signin_info(user_id=user_id, limit=limit)
 
